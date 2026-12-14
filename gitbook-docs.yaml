@@ -1,4 +1,10 @@
-root: ./
-structure:
-  readme: README.md
-  summary: SUMMARY.md
+site:
+  title: OS Metal Exchange
+  structure:
+    - type: space
+      key: os-metal-exchange-docs
+      title: OS Metal Exchange Docs
+      path: docs
+      default: true
+      content:
+        directory: .
