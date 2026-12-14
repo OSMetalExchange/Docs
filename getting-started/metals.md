@@ -10,7 +10,10 @@ Full planned metals list, with launch phase:
 | Nickel    | Ni     | Coming      | kilogram          | fractional kg   |
 | Aluminium | Al     | Coming      | kilogram          | fractional kg   |
 | Zinc      | Zn     | Coming      | kilogram          | fractional kg   |
-| Iron Ore  | Fe     | Coming      | tonne / kilogram  | fractional kg   |
+| Iron      | Fe     | Coming      | kilogram          | fractional kg   |
+| Platinum  | Pt     | Coming      | troy ounce / gram | fractional gram |
+| Palladium | Pd     | Coming      | troy ounce / gram | fractional gram |
+| Lead      | Pb     | Coming      | kilogram          | fractional kg   |
 
 Coming metals list only when a reliable oracle feed and a hedge exist for
 them — no feed, no hedge, no listing.

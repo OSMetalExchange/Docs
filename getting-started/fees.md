@@ -10,4 +10,4 @@ Every quote is all-in. Before you confirm you will see:
 There are no hidden charges after confirmation: if the executed price
 would differ from the quoted guard band, the trade aborts instead.
 
-**The spread is a flat 0.25% on every metal** — gold, silver, copper, nickel, aluminium, zinc, iron ore and the rest. One simple number, shown in every quote before you confirm.
+**The spread is a flat 0.25% on every metal** — all ten metals — gold, silver, copper, nickel, aluminium, zinc, iron, platinum, palladium and lead. One simple number, shown in every quote before you confirm.
