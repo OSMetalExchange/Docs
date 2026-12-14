@@ -11,4 +11,4 @@ Every quote is all-in. Before you confirm you will see:
 There are no hidden charges after confirmation: if the executed price
 would differ from the quoted guard band, the trade aborts instead.
 
-Final fee schedule will be published here before launch.
+**The spread is a flat 0.25% on every metal** — gold, silver, copper, nickel, aluminium, iron and the rest. One simple number, shown in every quote before you confirm.
