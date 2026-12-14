@@ -1,6 +1,8 @@
 <div align="center">
 
-# ⛏️ OS Metal Exchange
+<img src="assets/logo.svg" alt="OS Metal Exchange logo" width="200">
+
+# OS Metal Exchange
 
 ### Documentation
 
