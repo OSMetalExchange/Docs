@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="OS Metal Exchange logo" width="200">
+<img src="assets/logo-cover.svg" alt="OS Metal Exchange — Trade metal on Solana" width="900">
 
-# OS Metal Exchange
+# <img src="assets/logo.svg" alt="OS Metal Exchange logo" width="54" height="36" valign="middle"> OS Metal Exchange
 
 ### Documentation
 
