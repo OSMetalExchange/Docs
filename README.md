@@ -2,7 +2,7 @@
 
 <img src="assets/logo-cover.svg" alt="OS Metal Exchange — Trade metal on Solana" width="900">
 
-# <img src="assets/logo.svg" alt="OS Metal Exchange logo" width="54" height="36" valign="middle"> OS Metal Exchange
+# <img src="assets/logo-final.svg" alt="OS Metal Exchange logo" width="48" height="48" valign="middle"> OS Metal Exchange
 
 ### Documentation
 
@@ -171,7 +171,9 @@ getting-started/             how-it-works · metals · fees
 concepts/                    oracle-pricing · reserves
 security/                    security-model · official-links · anti-scam
 reference/                   roadmap · risks · faq
-.gitbook.yaml                GitBook configuration
+assets/                      official logo (logo-final.png/.svg, logo-readme-cover.png, logo-cover.svg)
+gitbook-docs.yaml            GitBook site configuration (Git Sync)
+.gitbook.yaml                GitBook space configuration
 ```
 
 ## Roadmap (Phase 0–3)
