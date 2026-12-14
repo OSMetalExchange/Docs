@@ -4,6 +4,8 @@
 - [How it works](getting-started/how-it-works.md)
 - [Metals and units](getting-started/metals.md)
 - [Fees and spreads](getting-started/fees.md)
+- [Airdrop & trader points](getting-started/airdrop.md)
+- [OS Metal token — tokenomics](getting-started/tokenomics.md)
 - [Oracle pricing](concepts/oracle-pricing.md)
 - [Reserves and proof of reserve](concepts/reserves.md)
 - [Security model](security/security-model.md)

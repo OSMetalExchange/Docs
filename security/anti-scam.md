@@ -15,7 +15,15 @@ you:
   wallet.
 - **Airdrop tokens you must claim through a link.** Unexpected tokens
   in your wallet are bait — don't interact with them, don't visit
-  sites named in their metadata.
+  sites named in their metadata. Our trader points programme (see
+  [Airdrop & trader points](../getting-started/airdrop.md)) has **no
+  claim open** and no token exists yet: any "claim your OS Metal
+  airdrop" link, DM, or countdown today is a scam.
+- **Sell you a token or a "private sale" allocation.** No OS Metal
+  token exists yet and **no private sale is open** — the token is
+  coming soon, with no launch date and no price announced (see
+  [Tokenomics](../getting-started/tokenomics.md)). Anyone offering
+  you an allocation, a discount, or a countdown is a scammer.
 - **Ask you to send funds to "unlock", "verify", or "double" them.**
   No giveaways, no doubling, no presale allocations by DM.
 

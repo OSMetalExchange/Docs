@@ -1,0 +1,124 @@
+# Airdrop & trader points
+
+**Coming soon.** The OS Metal token is coming, and the traders who
+build this market will be first in line. Trading on OS Metal Exchange
+earns **points**, and points and tier determine eligibility and share
+of the trader airdrop if and when a distribution takes place.
+
+> **No claim is open, no private sale is open, and no OS Metal
+> token exists yet.** Anyone selling an "OS Metal" token, offering
+> a "private sale" allocation, or sending you a link to "claim"
+> one is running a scam. When there is something to claim, it will be
+> announced on [osmetalexchange.com](https://osmetalexchange.com)
+> and the mint address will be listed under
+> [Official links & verification](../security/official-links.md)
+> first. We will never DM you about an airdrop.
+
+## The trader airdrop allocation
+
+**30% of the total supply — 300,000,000 tokens — is the Airdrop
+allocation**, inside a 1,000,000,000 total supply. It is the
+largest single allocation in the tokenomics: bigger than the
+Private Sale (20%), the Treasury / DAO (15%) and the Team (10%).
+Full allocation and vesting: [Tokenomics](tokenomics.md).
+
+The Airdrop allocation is held in a DAO vault and released over
+4 years, season by season, never all at once. Each season's terms
+are announced before that season's snapshot. No season, snapshot
+or claim date has been announced — **coming soon** is the whole
+announcement, and anyone quoting you a date or a price is not us.
+
+## How points work — in plain language
+
+Points reward **genuine trading**: real positions, taken with real
+USDC, held with real market risk. In general:
+
+- **Trading volume counts.** Buys and sells on the ten metals during
+  an announced season earn points in proportion to how much you
+  genuinely trade.
+- **Holding counts more than flipping.** The longer a position is
+  genuinely held, the more it is worth. Rapid in-and-out trading
+  earns little or nothing.
+- **Consistency counts.** Trading regularly across a season is worth
+  more than one short burst.
+- **Breadth counts.** Trading across several metals and keeping real
+  metal balances can add to your score.
+- **Very large volume earns at diminishing rates**, so the programme
+  stays for traders as a whole, not for whoever can push the most
+  volume through in a day.
+
+Exact scoring parameters are **not published**. That is deliberate:
+published thresholds are a farming manual for bots, and this
+programme exists to reward genuine holders and traders, not scripts
+that read the docs and optimise against them. The principles above
+are the whole strategy a real trader needs — trade genuinely, hold
+real positions, trade consistently. Scoring is computed from
+on-chain trade events, reviewed for abuse, and finalised per epoch;
+points shown before finalisation are provisional.
+
+Only settled trades on the official program during an announced
+season count. Devnet/testnet activity does not earn allocation
+points.
+
+## Tiers
+
+Consistent genuine trading moves you up through the tiers —
+**Explorer → Bronze → Silver → Gold → Platinum → Diamond**. Higher
+tiers reflect sustained, genuine activity across a season, not a
+single burst, and tier influences eligibility and share alongside
+points. Tier thresholds are not published, for the same anti-bot
+reason as the scoring parameters.
+
+## Fair-play rules
+
+Points exist to reward real trading, so wash trading and bot/sybil
+farming earn nothing:
+
+- Rapid buy-sell round-trips and other wash patterns earn no points,
+  and repeated abuse can remove points or exclude a wallet for the
+  season.
+- Moving metal tokens between wallets to manufacture activity earns
+  nothing.
+- Wallets that are funded, timed, or operated together are treated
+  as one — limits and the one-allocation rule apply to the group,
+  not per wallet.
+- Team, admin, and market-maker wallets are excluded and earn
+  nothing.
+- Every trade pays the real 0.25% spread. There is no zero-cost
+  volume here, by design — farming costs real money at real market
+  risk.
+- Points obtained by excluded behaviour are void, even if they were
+  shown on a leaderboard before review.
+
+## Top Traders leaderboard
+
+The website's **Top Traders** leaderboard (`/leaderboard/`) ranks
+traders by points for each season — rank, masked wallet
+(`7xKz…9fQa`), eligible settled volume, points, and tier. Use the
+season selector to view past seasons; finalised epochs are the
+record, and anything shown before finalisation is labelled
+provisional and can change after fair-play review. Connect your
+wallet on the leaderboard to see your own rank. There is no
+leaderboard until the first epoch finalises — we will never seed
+it with fake rows.
+
+A leaderboard rank is a record of genuine trading, not a payout
+promise: eligibility and share of the 30% Airdrop allocation are
+set by the final published terms for each season, after fair-play
+review — not by rank alone, and never by a screenshot of a
+provisional board.
+
+## What points are — and are not
+
+- Points are **not tokens**, have no cash value, and cannot be
+  bought, sold, or transferred.
+- Points do not guarantee an allocation or any specific amount. The
+  final eligibility rules, allocation formula, and claim terms will
+  be published before any snapshot.
+- Eligibility may depend on your jurisdiction and identity checks at
+  claim time, as required by law.
+- Seasons and scoring may change between seasons; changes are
+  announced before a season starts.
+
+Trade metal, hold your position, trade consistently — that is the
+whole programme.
