@@ -1,10 +1,3 @@
-# OS Metal Exchange — GitBook site configuration (Git Sync).
-# Official logo only: assets/logo.svg (new official logo, embedded PNG,
-# small 48px header on README.md). There is no cover/banner image —
-# do not set a GitBook cover/banner. Note: the gitbook-docs.yaml schema
-# has no logo property (site allows only title + structure) — the site
-# header logo/icon is set in GitBook under Customize > General,
-# uploading assets/logo.svg.
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: OS Metal Exchange
