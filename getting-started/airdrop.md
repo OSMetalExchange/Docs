@@ -1,5 +1,10 @@
 # Airdrop & trader points
 
+> **Docs-only.** This page in the Docs is the only official Airdrop
+> page. There is no Airdrop page or claim page on the website —
+> any site offering an OS Metal airdrop claim today is a scam.
+> Questions: contact@osmetalexchange.com.
+
 > **Season not started — devnet earns 0 allocation points.** No points
 > season is running, no snapshot or claim is open, and devnet/testnet
 > activity earns **0** points toward any airdrop. Anything showing
@@ -15,16 +20,21 @@ and when a distribution takes place.
 > token exists yet.** Anyone selling an "OS Metal" token, offering
 > a "private sale" allocation, or sending you a link to "claim"
 > one is running a scam. When there is something to claim, it will be
-> announced on the official website
-> [os-metal-exchange.pages.dev](https://os-metal-exchange.pages.dev)
-> and the mint address will be listed under
+> announced in these Docs first (the website may link here; the
+> Airdrop details themselves stay Docs-only), and the mint address
+> will be listed under
 > [Official links & verification](../security/official-links.md)
 > first. We will never DM you about an airdrop.
 
-## The trader airdrop allocation
+## The planned trader airdrop allocation
 
-**30% of the total supply — 300,000,000 tokens — is the Airdrop
-allocation**, inside a 1,000,000,000 total supply. For comparison,
+**Planned, not promised:** the published tokenomics plan earmarks
+**30% of the planned total supply — 300,000,000 of 1,000,000,000
+tokens — as the Airdrop allocation**. No token exists yet, no season
+is running, and this plan is not a guarantee that any allocation,
+amount or payout will ever be made to any wallet; final terms, if a
+distribution happens at all, are the ones published before that
+season's snapshot. For comparison,
 the Private Sale is 20% and the Team allocation is 10%.
 Full allocation and vesting: [Tokenomics](tokenomics.md).
 
@@ -47,8 +57,9 @@ Points reward **genuine trading**: real positions, taken with real
 USDC, held with real market risk. In general:
 
 - **Trading volume counts (in a future announced season).** Buys and
-  sells on the ten metals during an announced season would earn points in proportion to how much you
-  genuinely trade.
+  sells on the eligible, quotable metals during an announced season
+  would earn points in proportion to how much you genuinely trade.
+  Iron (Coming Soon) and paused metals cannot trade and earn nothing.
 - **Holding counts more than flipping.** The longer a position is
   genuinely held, the more it is worth. Rapid in-and-out trading
   earns little or nothing.
@@ -120,7 +131,7 @@ leaderboard until the first epoch finalises — we will never seed
 it with fake rows.
 
 A leaderboard rank is a record of genuine trading, not a payout
-promise: eligibility and share of the 30% Airdrop allocation are
+promise: eligibility and share of the planned Airdrop allocation are
 set by the final published terms for each season, after fair-play
 review — not by rank alone, and never by a screenshot of a
 provisional board.
@@ -139,3 +150,7 @@ provisional board.
 
 Trade metal, hold your position, trade consistently — that is the
 whole programme.
+
+Questions: **contact@osmetalexchange.com** — the only official
+contact address. We will never DM you about an airdrop, and no
+allocation or payout is guaranteed.

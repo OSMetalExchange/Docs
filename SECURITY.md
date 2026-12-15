@@ -79,7 +79,7 @@ that put funds, fees, or admin control at risk:
 | Website / UI bugs | Design, layout, broken links, typos, SEO, accessibility, browser quirks |
 | Frontend-only issues | Display bugs, stale UI numbers, chart rendering — unless they trick users into signing a harmful transaction (then show that chain) |
 | Social media / community | X/Discord/GitHub account issues, impersonation reports (tell us, no bounty) |
-| Third-party services | Pyth, metals.dev, LME/COMEX providers, Cloudflare, Solana client/validator — report to them; our misuse of them is in scope |
+| Third-party services | Indicative FastForex price provider (pending), Cloudflare, Solana client/validator — report to them; our misuse of them is in scope |
 | Known / documented issues | Anything in our public gate board, audit notes, or SECURITY.md control table, without new impact |
 | Theoretical, no PoC | Scanner output, code-reading, "could possibly" — running PoC mandatory |
 | DoS / spam | Volumetric flooding, rate-limit noise, griefing with no bug |
@@ -137,15 +137,14 @@ with:
 Do **not** open a public GitHub issue for a vulnerability.
 
 > Mailbox note (honest status, 2026-12-15): `contact@osmetalexchange.com`
-> is the only official contact address, but the `osmetalexchange.com`
-> domain had **no MX records** when last verified, so mail may bounce
-> until MX records and the mailbox are configured. If your report
+> is the only official contact address. Mailbox operation is not
+> yet fully verified, so mail may bounce. If your report
 > bounces, reach the team via the GitHub org
 > (https://github.com/OSMetalExchange) and say you have a security
 > report — do not post details publicly.
 >
 > Machine-readable contact (RFC 9116):
-> https://os-metal-exchange.pages.dev/.well-known/security.txt
+> https://osmetalexchange.com/.well-known/security.txt
 > (canonical; an identical copy is served at `/security.txt` and kept
 > at `security.txt` in the MetalExchange repo — the website file is
 > the source of truth if copies ever differ).
@@ -173,14 +172,15 @@ _No reports yet — be the first._
 
 ## Official links — everything else is a scam
 
-- Website: https://os-metal-exchange.pages.dev (domain
-  `osmetalexchange.com` being attached)
+- Website (devnet): https://osmetalexchange.com
+- Docs: https://docs.osmetalexchange.com
+- X: [@osmetalexchange](https://x.com/osmetalexchange) — the only official X account; we never DM first
 - Security contact: contact@osmetalexchange.com — the only official
   contact email; anyone writing from another address claiming to be
   us is unverified
 - security.txt (RFC 9116):
-  https://os-metal-exchange.pages.dev/.well-known/security.txt
-- Bug bounty: https://os-metal-exchange.pages.dev/bug-bounty/
+  https://osmetalexchange.com/.well-known/security.txt
+- Bug bounty: Docs-only — [Bug bounty](security/bug-bounty.md) in these docs; no website page
 - GitHub: https://github.com/OSMetalExchange
 - Devnet program: `43bZVCoQrBULYmiNPw5otAAByV9it81eSvMbpAEUcQ1k`
 

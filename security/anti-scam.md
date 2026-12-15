@@ -2,7 +2,7 @@
 
 OS Metal Exchange is pre-launch: no mainnet trading is live, no real
 user funds are accepted, and no OS Metal token exists yet. A devnet
-preview (test funds only) runs at <https://os-metal-exchange.pages.dev>. That
+preview (test funds only) runs at <https://osmetalexchange.com>. That
 makes this simple — right now, **every** offer to sell you a token,
 allocation, or mainnet trade involving our name is a scam. When we do launch, these rules will still protect
 you:
@@ -32,8 +32,9 @@ you:
 
 ## Protect yourself
 
-1. **Check the address bar.** Only `os-metal-exchange.pages.dev`
-   today (`osmetalexchange.com` is not yet attached to the website).
+1. **Check the address bar.** Only `osmetalexchange.com`
+   is the official website (devnet). Docs: `docs.osmetalexchange.com`.
+   X: [@osmetalexchange](https://x.com/osmetalexchange).
    Bookmark it; type it yourself.
    See [Official links & verification](official-links.md).
 2. **Verify tokens by mint address, not name.** Fake tokens copy our
@@ -53,5 +54,5 @@ you:
 If you spot a fake site, account, or token using our name, report it
 to the platform hosting it and let us know at
 contact@osmetalexchange.com — do not engage with the scammer.
-Canonical security.txt: <https://os-metal-exchange.pages.dev/.well-known/security.txt> ·
-Bug-bounty policy: <https://os-metal-exchange.pages.dev/bug-bounty/>
+Canonical security.txt: <https://osmetalexchange.com/.well-known/security.txt> ·
+Bug bounty is Docs-only: [Bug bounty](bug-bounty.md) in these docs.

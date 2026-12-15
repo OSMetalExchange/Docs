@@ -1,5 +1,9 @@
 # Bug bounty — up to $100,000
 
+> **Docs-only.** This page in the Docs is the only official bug-bounty
+> page. There is no bug-bounty page on the website. Report privately
+> to contact@osmetalexchange.com (subject: `Security report`).
+
 OS Metal Exchange is a Solana-based exchange for trading metals in small
 units, settled in USDC against an on-chain reserve vault. Security is
 the product: we would rather pay a researcher than lose user funds.
@@ -19,7 +23,9 @@ or freezing/bricking, without anyone's permission. Theory, scanner
 output, and code-reading alone do not pay.
 
 We pay for valid, responsibly disclosed vulnerabilities in the scope
-below. Reward ranges:
+below, subject to the honest-status and funding terms in this
+document — the ranges are a published policy, not a guaranteed
+payout for any individual report. Reward ranges:
 
 | Severity | Reward (USD) | Examples |
 |---|---|---|
@@ -39,9 +45,9 @@ the PoC.
 - OS Metal Exchange is **pre-mainnet**. The Solana program runs on
   **devnet** today (program
   `43bZVCoQrBULYmiNPw5otAAByV9it81eSvMbpAEUcQ1k`; website
-  https://os-metal-exchange.pages.dev, API
-  https://osmetal-api.osmetalexchange.workers.dev — status may be
-  degraded with metals halted on stale/delayed feeds); there are no
+  https://osmetalexchange.com, API
+  internal API (not published) — status may be
+  degraded with metals halted on stale indicative FastForex prices (licence pending) or Iron (Coming Soon)); there are no
   mainnet user funds yet. Devnet metal mints are classic SPL Token
   (not Token-2022) synthetic price exposure, not physical metal.
   External audit, legal/licensing, and hedge gates are pending.
@@ -75,7 +81,7 @@ that put funds, fees, or admin control at risk:
 | In scope | Why |
 |---|---|
 | Solana Anchor program: reserve vault, metal mints, buy/sell settlement, oracle verification, caps, pause/guardian, fee withdrawal, migrate/upgrade paths | Direct fund/fee risk |
-| Pricing / oracle aggregation / hedge / reserve logic (Rust core crates) | Mispricing = fund loss |
+| Pricing / FastForex feed checks / hedge / reserve logic (Rust core crates) | Mispricing = fund loss. Indicative FastForex prices, licence pending — devnet test only, no real money, not mainnet; a bug that lets a non-FastForex feed, delayed or invented price quote/settle — including for Iron (Coming Soon) — is in scope |
 | API / SDK / admin / keeper **only if** the bug leads to fund, fee, or admin compromise (auth bypass, forged quotes settling on-chain, key leakage, maintenance/pause abuse) | Chain to funds |
 | Points/leaderboard manipulation **only if** it can be converted to real economic gain at scale | Economic impact |
 
@@ -84,7 +90,7 @@ that put funds, fees, or admin control at risk:
 | Website / UI bugs | Design, layout, broken links, typos, SEO, accessibility, browser quirks |
 | Frontend-only issues | Display bugs, stale UI numbers, chart rendering — unless they trick users into signing a harmful transaction (then show that chain) |
 | Social media / community | X/Discord/GitHub account issues, impersonation reports (tell us, no bounty) |
-| Third-party services | Pyth, metals.dev, LME/COMEX providers, Cloudflare, Solana client/validator — report to them; our misuse of them is in scope |
+| Third-party services | Indicative FastForex price provider (pending), Cloudflare, Solana client/validator — report to them; our misuse of them is in scope |
 | Known / documented issues | Anything in our public gate board, audit notes, or SECURITY.md control table, without new impact |
 | Theoretical, no PoC | Scanner output, code-reading, "could possibly" — running PoC mandatory |
 | DoS / spam | Volumetric flooding, rate-limit noise, griefing with no bug |
@@ -142,15 +148,14 @@ with:
 Do **not** open a public GitHub issue for a vulnerability.
 
 > Mailbox note (honest status, 2026-12-15): `contact@osmetalexchange.com`
-> is the only official contact address, but the `osmetalexchange.com`
-> domain had **no MX records** when last verified, so mail may bounce
-> until MX records and the mailbox are configured. If your report
+> is the only official contact address. Mailbox operation is not
+> yet fully verified, so mail may bounce. If your report
 > bounces, reach the team via the GitHub org
 > (https://github.com/OSMetalExchange) and say you have a security
 > report — do not post details publicly.
 >
 > Machine-readable contact (RFC 9116):
-> https://os-metal-exchange.pages.dev/.well-known/security.txt
+> https://osmetalexchange.com/.well-known/security.txt
 > (canonical; an identical copy is served at `/security.txt` and kept
 > at `security.txt` in the MetalExchange repo — the website file is
 > the source of truth if copies ever differ).
@@ -178,14 +183,15 @@ _No reports yet — be the first._
 
 ## Official links — everything else is a scam
 
-- Website: https://os-metal-exchange.pages.dev (domain
-  `osmetalexchange.com` being attached)
+- Website (devnet): https://osmetalexchange.com
+- Docs: https://docs.osmetalexchange.com
+- X: [@osmetalexchange](https://x.com/osmetalexchange) — the only official X account; we never DM first
 - Security contact: contact@osmetalexchange.com — the only official
   contact email; anyone writing from another address claiming to be
   us is unverified
 - security.txt (RFC 9116):
-  https://os-metal-exchange.pages.dev/.well-known/security.txt
-- Bug bounty: https://os-metal-exchange.pages.dev/bug-bounty/
+  https://osmetalexchange.com/.well-known/security.txt
+- Bug bounty: this Docs page is the only official bug-bounty page (Docs-only; no website page)
 - GitHub: https://github.com/OSMetalExchange
 - Devnet program: `43bZVCoQrBULYmiNPw5otAAByV9it81eSvMbpAEUcQ1k`
 

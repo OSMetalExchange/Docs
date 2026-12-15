@@ -6,18 +6,16 @@ and whole websites. This page is the one place to check.
 
 ## Official links
 
-- **Website (devnet preview):** https://os-metal-exchange.pages.dev
-  The `osmetalexchange.com` domain is not yet attached to the website.
-  Any other `pages.dev` address or lookalike domain (extra letters,
+- **Website (devnet):** https://osmetalexchange.com
+  Any other address or lookalike domain (extra letters,
   different ending, "osmetal-exchange", "osmetalexchange-app", …) is fake.
-- **API (devnet):** https://osmetal-api.osmetalexchange.workers.dev
-  Status may be degraded, with metals halted on stale/delayed feeds.
 - **Contact:** contact@osmetalexchange.com
 - **security.txt (canonical, RFC 9116):**
-  https://os-metal-exchange.pages.dev/.well-known/security.txt
-- **Bug-bounty policy:** https://os-metal-exchange.pages.dev/bug-bounty/
+  https://osmetalexchange.com/.well-known/security.txt
+- **Bug bounty:** Docs-only — [Bug bounty](bug-bounty.md) in these docs is the only official page; there is no bug-bounty page on the website, so any website claiming to host it is fake.
 - **GitHub:** https://github.com/OSMetalExchange
-- **Docs:** this site, linked from the website and the GitHub org.
+- **Docs:** https://docs.osmetalexchange.com
+- **X:** [@osmetalexchange](https://x.com/osmetalexchange) — the only official X account. We never DM first.
 
 Type the website address yourself or use your own bookmark. Do not
 follow links from DMs, ads, search results, or replies under our

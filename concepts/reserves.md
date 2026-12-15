@@ -2,7 +2,7 @@
 
 The launch design is a reserve-backed, hedged model — the hedge
 arrangement, external audit, and legal/licensing clearance are still
-**pending gates**, so do not treat hedging as live today. Devnet preview
+**pending gates**, so do not treat hedging as live today. Devnet site
 only: test funds, no mainnet, no real user funds.
 
 - User USDC is held in an on-chain reserve vault.
