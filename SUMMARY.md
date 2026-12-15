@@ -12,6 +12,7 @@
 - [Security model](security/security-model.md)
 - [Official links & verification](security/official-links.md)
 - [Avoid scams](security/anti-scam.md)
+- [Bug bounty — up to $100,000](security/bug-bounty.md)
 - [Roadmap: Phase 0 to Phase 3](reference/roadmap.md)
 - [Risks and disclosures](reference/risks.md)
 - [FAQ](reference/faq.md)
