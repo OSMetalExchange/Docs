@@ -1,15 +1,22 @@
 # Airdrop & trader points
 
+> **Season not started — devnet earns 0 allocation points.** No points
+> season is running, no snapshot or claim is open, and devnet/testnet
+> activity earns **0** points toward any airdrop. Anything showing
+> devnet "points" is a test display with no allocation value.
+
 **Coming soon.** The OS Metal token is coming, and the traders who
-build this market will be first in line. Trading on OS Metal Exchange
-earns **points**, and points and tier determine eligibility and share
-of the trader airdrop if and when a distribution takes place.
+build this market will be first in line. If and when an announced season
+runs, genuine trading in that season would earn **points**, and points
+and tier would determine eligibility and share of the trader airdrop if
+and when a distribution takes place.
 
 > **No claim is open, no private sale is open, and no OS Metal
 > token exists yet.** Anyone selling an "OS Metal" token, offering
 > a "private sale" allocation, or sending you a link to "claim"
 > one is running a scam. When there is something to claim, it will be
-> announced on [osmetalexchange.com](https://osmetalexchange.com)
+> announced on the official website
+> [os-metal-exchange.pages.dev](https://os-metal-exchange.pages.dev)
 > and the mint address will be listed under
 > [Official links & verification](../security/official-links.md)
 > first. We will never DM you about an airdrop.
@@ -39,8 +46,8 @@ $10,000 → 316) — not 1 dollar = 1 point.
 Points reward **genuine trading**: real positions, taken with real
 USDC, held with real market risk. In general:
 
-- **Trading volume counts.** Buys and sells on the ten metals during
-  an announced season earn points in proportion to how much you
+- **Trading volume counts (in a future announced season).** Buys and
+  sells on the ten metals during an announced season would earn points in proportion to how much you
   genuinely trade.
 - **Holding counts more than flipping.** The longer a position is
   genuinely held, the more it is worth. Rapid in-and-out trading
@@ -65,8 +72,8 @@ on-chain trade events, reviewed for abuse, and finalised per epoch;
 points shown before finalisation are provisional.
 
 Only settled trades on the official program during an announced
-season count. Devnet/testnet activity does not earn allocation
-points.
+season would count. **No season has started and devnet/testnet
+activity earns 0 allocation points.**
 
 ## Tiers
 
@@ -101,8 +108,9 @@ farming earn nothing:
 
 ## Top Traders leaderboard
 
-The website's **Top Traders** leaderboard (`/leaderboard/`) ranks
-traders by points for each season — rank, masked wallet
+The website's **Top Traders** leaderboard (`/leaderboard/`) will rank
+traders by points for each season once a season exists — today no
+season has started, so there are no allocation points to rank — rank, masked wallet
 (`7xKz…9fQa`), eligible settled volume, points, and tier. Use the
 season selector to view past seasons; finalised epochs are the
 record, and anything shown before finalisation is labelled

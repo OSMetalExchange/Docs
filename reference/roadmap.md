@@ -2,6 +2,12 @@
 
 We build everything first, then launch. No phase is skipped.
 
+> Today: devnet preview only (<https://os-metal-exchange.pages.dev>, API
+> <https://osmetal-api.osmetalexchange.workers.dev>, devnet program
+> `43bZVCoQrBULYmiNPw5otAAByV9it81eSvMbpAEUcQ1k`). No mainnet, no real user funds.
+> API status may be degraded with metals halted on stale/delayed feeds.
+> External audit, legal/licensing, and hedge gates are pending.
+
 - **Phase 0 — Foundations:** oracle/data licensing, hedge broker, legal
   review, jurisdiction and KYC decisions, waitlist.
 - **Phase 1 — Core build:** Anchor program, Rust pricing/oracle/hedge/
@@ -11,5 +17,7 @@ We build everything first, then launch. No phase is skipped.
 - **Phase 3 — Launch readiness:** final audits, legal sign-off, production
   hosting, monitored rollout with capped limits, then public launch.
 
-Additional metals (nickel, iron and more) and physical redemption follow
-after a stable launch.
+All ten metals require a fresh licensed feed and a hedge before real
+trading; halted-when-stale is permanent behaviour, not a launch bug.
+Tokens are synthetic USDC-redeemable price exposure; no physical
+redemption is offered or promised.

@@ -1,8 +1,12 @@
 # OS Metal token — tokenomics
 
+> **Season not started — devnet earns 0 allocation points.** No airdrop
+> season, snapshot, or claim is open.
+
 **Coming soon.** The OS Metal token is coming — no launch date has
 been announced, no price has been set, and **no OS Metal token
-exists yet**.
+exists yet**. No mainnet trading is live and no real user funds are
+accepted; external audit, legal/licensing, and hedge gates are pending.
 
 > **No private sale is open.** Anyone selling an "OS Metal" token,
 > offering you a "private sale" allocation, or sending you a link to
@@ -10,8 +14,8 @@ exists yet**.
 > or deadline they quote. When the token exists, its mint address
 > will be listed under
 > [Official links & verification](../security/official-links.md)
-> first, and any sale will be announced on
-> [osmetalexchange.com](https://osmetalexchange.com). We will never
+> first, and any sale will be announced on the official website
+> [os-metal-exchange.pages.dev](https://os-metal-exchange.pages.dev). We will never
 > DM you about the token, a private sale, or an airdrop. See
 > [Avoid scams](../security/anti-scam.md).
 
@@ -40,7 +44,7 @@ build this market come first.
 
 - **Chart type:** donut chart, centre label: **1,000,000,000** / "total supply".
 - **Segments (in this order, clockwise from top):** Airdrop 30% · Private Sale 20% · Treasury / DAO 15% · Team 10% · Liquidity & Market Making 10% · Community & Ecosystem 5% · Reserve 5% · Marketing, Partners & Advisors 5%.
-- **Colours (logo palette, no yellow):** bright teal-green for Airdrop (highlight this segment — it is the trader story, and label it "Airdrop (traders)"), blue for Private Sale, violet/purple for Treasury / DAO, silver for Team, cyan for Liquidity & Market Making, teal for Community & Ecosystem, dark grey for Reserve, indigo for Marketing, Partners & Advisors. Dark premium background, solid (no transparency tint).
+- **Colours:** bright teal-green for Airdrop (highlight this segment — it is the trader story, and label it "Airdrop (traders)"), blue for Private Sale, violet/purple for Treasury / DAO, silver for Team, cyan for Liquidity & Market Making, teal for Community & Ecosystem, dark grey for Reserve, indigo for Marketing, Partners & Advisors. Dark premium background, solid (no transparency tint).
 - **Beside the chart:** allocation table (name, %, token amount) + vesting/lock table (allocation, %, years held + schedule) below. On mobile: chart first, tables stacked under it, no horizontal scroll.
 - **Interactions:** hover/tap a segment highlights the matching table row and shows name + % + amount + years held. No price, no market cap, no FDV, no countdown anywhere near the chart.
 - **Accessibility:** every segment also listed in the table with its % and years in text; colour is never the only way to read the chart.
@@ -69,9 +73,11 @@ on-chain.
 
 ## How traders earn
 
-Trading on OS Metal Exchange earns points, and points and tier
-determine eligibility and share of the trader airdrop — the 30%
-allocation above — if and when a distribution takes place. Genuine
+No season has started and devnet activity earns **0 allocation
+points**. If a season is announced, genuine trading in that season
+would earn points, and points and tier would determine eligibility and
+share of the trader airdrop — the 30% allocation above — if and when a
+distribution takes place. Genuine
 trading is what counts: real positions, held with real market risk,
 traded consistently. Wash trading and bot/sybil farming earn
 nothing. See [Airdrop & trader points](airdrop.md), including the
