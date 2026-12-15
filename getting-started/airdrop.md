@@ -17,18 +17,24 @@ of the trader airdrop if and when a distribution takes place.
 ## The trader airdrop allocation
 
 **30% of the total supply — 300,000,000 tokens — is the Airdrop
-allocation**, inside a 1,000,000,000 total supply. It is the
-largest single allocation in the tokenomics: bigger than the
-Private Sale (20%), the Treasury / DAO (15%) and the Team (10%).
+allocation**, inside a 1,000,000,000 total supply. For comparison,
+the Private Sale is 20% and the Team allocation is 10%.
 Full allocation and vesting: [Tokenomics](tokenomics.md).
 
 The Airdrop allocation is held in a DAO vault and released over
-4 years, season by season, never all at once. Each season's terms
+2 years, season by season, never all at once, at most 15% of total
+supply (150,000,000 tokens) per year. Each season's terms
 are announced before that season's snapshot. No season, snapshot
 or claim date has been announced — **coming soon** is the whole
 announcement, and anyone quoting you a date or a price is not us.
 
 ## How points work — in plain language
+
+The full formula, worked examples and tier table are on
+[How points are calculated](points.md):
+`Total = (Trade + Holding) × Diversity + Consistency`, with trade
+points on a square-root daily curve ($10 → 10 points, $250 → 50,
+$10,000 → 316) — not 1 dollar = 1 point.
 
 Points reward **genuine trading**: real positions, taken with real
 USDC, held with real market risk. In general:
@@ -47,7 +53,9 @@ USDC, held with real market risk. In general:
   stays for traders as a whole, not for whoever can push the most
   volume through in a day.
 
-Exact scoring parameters are **not published**. That is deliberate:
+The formula itself is published on
+[How points are calculated](points.md). What stays unpublished is
+the exact anti-wash and anti-sybil thresholds — that is deliberate:
 published thresholds are a farming manual for bots, and this
 programme exists to reward genuine holders and traders, not scripts
 that read the docs and optimise against them. The principles above
@@ -66,8 +74,9 @@ Consistent genuine trading moves you up through the tiers —
 **Explorer → Bronze → Silver → Gold → Platinum → Diamond**. Higher
 tiers reflect sustained, genuine activity across a season, not a
 single burst, and tier influences eligibility and share alongside
-points. Tier thresholds are not published, for the same anti-bot
-reason as the scoring parameters.
+points. Tier thresholds (Bronze 50+, Silver 150+, Gold 400+,
+Platinum 1,000+, Diamond 2,500+) are listed on
+[How points are calculated](points.md#tiers).
 
 ## Fair-play rules
 

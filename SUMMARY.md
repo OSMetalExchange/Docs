@@ -5,6 +5,7 @@
 - [Metals and units](getting-started/metals.md)
 - [Fees and spreads](getting-started/fees.md)
 - [Airdrop & trader points](getting-started/airdrop.md)
+- [How points are calculated](getting-started/points.md)
 - [OS Metal token — tokenomics](getting-started/tokenomics.md)
 - [Oracle pricing](concepts/oracle-pricing.md)
 - [Reserves and proof of reserve](concepts/reserves.md)
