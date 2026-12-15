@@ -70,16 +70,15 @@ Holding(lot) = √(10 × C) × min(d, 90) / 60
 
 ### 3. Diversity multiplier
 
-Trading more of the ten metals multiplies your
+Trading more of the eligible metals multiplies your
 `(Trade + Holding)` score:
 
 ```
 Diversity = 1 + 0.02 × (distinct metals traded − 1)
 ```
 
-That is ×1.00 for one metal, rising to a cap of **×1.18** for all
-ten metals (gold, silver, copper, nickel, aluminium, zinc, iron,
-platinum, palladium, lead).
+That is ×1.00 for one metal, rising toward a cap of **×1.18** as more
+eligible metals trade. Devnet trades in the 9 quotable metals count toward the provisional test score; iron (Coming Soon) cannot add diversity while Coming Soon.
 
 ### 4. Consistency bonus
 
@@ -107,7 +106,7 @@ in a day.
 
 In a future announced season, your breakdown — trade, holding,
 diversity, consistency and tier — would be shown on the website's
-[Top Traders leaderboard](https://os-metal-exchange.pages.dev/leaderboard/),
+[Top Traders leaderboard](https://osmetalexchange.com/leaderboard/),
 your profile, and the airdrop points checker.
 
 ## Tiers

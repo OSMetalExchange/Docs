@@ -2,15 +2,20 @@
 
 **Is OS Metal Exchange live?**
 No mainnet trading is live and no real user funds are accepted. A devnet
-preview (test funds only) is at <https://os-metal-exchange.pages.dev> with API
-<https://osmetal-api.osmetalexchange.workers.dev>; status may be degraded with some
-metals halted on stale/delayed feeds. External audit, legal/licensing,
+preview (test funds only) is at <https://osmetalexchange.com>; status may be degraded with metals Paused on stale indicative FastForex prices (licence pending);
+Iron (Coming Soon) is not an incident. External audit, legal/licensing,
 and hedge gates are pending before any mainnet launch.
 
 **Which metals?**
-Ten metals are planned (mAU, mAG, mPT, mPD by the gram; mCU, mNI, mAL,
-mZN, mFE, mPB by the kilogram), each tradable only with a fresh licensed
-feed and a hedge — halted metals cannot be traded.
+**9 metals quotable on devnet when fresh — indicative FastForex prices, licence pending. Iron is Coming Soon.**
+Gold, silver, platinum and palladium by the gram; copper, nickel,
+aluminium, zinc and lead by the kilogram. Iron shows no price, quote,
+chart or trade buttons. Devnet test only, test USDC, no real money, not
+mainnet; stale/halted metals are Paused and cannot be traded.
+
+**Where do I trade — Market or Trade?**
+They are the same page. **Market is Trade**: open Market to buy and
+sell metals; there is no separate trade page.
 
 **What do I pay with?**
 USDC on Solana.
@@ -19,8 +24,11 @@ USDC on Solana.
 Yes — fractional units are a core design goal.
 
 **Where do prices come from?**
-Market oracle/reference feeds with anti-bot and staleness protections;
-stale or delayed feeds halt that metal instead of guessing a price.
+Indicative FastForex prices (licence pending), with anti-bot and staleness protections. There is no
+fallback or delayed substitute: a stale or missing indicative FastForex price (licence pending) pauses
+that metal instead of guessing a price. Candle charts use the
+same FastForex data/history as the trade price, label source and timeframe,
+and show gaps — never invented candles — when closed or stale.
 
 **Is my metal physically stored?**
 No. Tokens are synthetic price exposure redeemable in USDC — not
@@ -49,5 +57,5 @@ leaderboard ranks traders by points each season. See
 
 **How do I contact you / report a security issue?**
 Email contact@osmetalexchange.com. Canonical security.txt:
-<https://os-metal-exchange.pages.dev/.well-known/security.txt> · Bug-bounty policy:
-<https://os-metal-exchange.pages.dev/bug-bounty/>
+<https://osmetalexchange.com/.well-known/security.txt> · Bug bounty
+is Docs-only: [Bug bounty](../security/bug-bounty.md) in these docs.

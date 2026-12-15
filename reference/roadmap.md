@@ -2,13 +2,13 @@
 
 We build everything first, then launch. No phase is skipped.
 
-> Today: devnet preview only (<https://os-metal-exchange.pages.dev>, API
-> <https://osmetal-api.osmetalexchange.workers.dev>, devnet program
+> Today: devnet site only (<https://osmetalexchange.com>, API
+> internal API (not published), devnet program
 > `43bZVCoQrBULYmiNPw5otAAByV9it81eSvMbpAEUcQ1k`). No mainnet, no real user funds.
-> API status may be degraded with metals halted on stale/delayed feeds.
+> 9 metals quotable on devnet when fresh (indicative FastForex, licence pending), iron Coming Soon. API status may be degraded with metals Paused on stale indicative FastForex prices (licence pending); Iron (Coming Soon) is not an incident.
 > External audit, legal/licensing, and hedge gates are pending.
 
-- **Phase 0 — Foundations:** oracle/data licensing, hedge broker, legal
+- **Phase 0 — Foundations:** FastForex feed access/licensing, hedge broker, legal
   review, jurisdiction and KYC decisions, waitlist.
 - **Phase 1 — Core build:** Anchor program, Rust pricing/oracle/hedge/
   reserve engines, trade frontend, admin system, devnet testing.
@@ -17,7 +17,11 @@ We build everything first, then launch. No phase is skipped.
 - **Phase 3 — Launch readiness:** final audits, legal sign-off, production
   hosting, monitored rollout with capped limits, then public launch.
 
-All ten metals require a fresh licensed feed and a hedge before real
-trading; halted-when-stale is permanent behaviour, not a launch bug.
+Today the 9 metals quote on devnet only from indicative FastForex prices
+(licence pending) when live and fresh; stale/halted metals pause. Iron
+stays Coming Soon until a benchmark and licensed feed exist for it.
+Mainnet trading requires the licence confirmed in writing, a hedge, and
+the legal/audit gates. Paused-when-stale is permanent behaviour, not a
+launch bug.
 Tokens are synthetic USDC-redeemable price exposure; no physical
 redemption is offered or promised.

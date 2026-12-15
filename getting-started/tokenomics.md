@@ -15,7 +15,7 @@ accepted; external audit, legal/licensing, and hedge gates are pending.
 > will be listed under
 > [Official links & verification](../security/official-links.md)
 > first, and any sale will be announced on the official website
-> [os-metal-exchange.pages.dev](https://os-metal-exchange.pages.dev). We will never
+> [osmetalexchange.com](https://osmetalexchange.com). We will never
 > DM you about the token, a private sale, or an airdrop. See
 > [Avoid scams](../security/anti-scam.md).
 
