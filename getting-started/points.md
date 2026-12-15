@@ -8,10 +8,12 @@ flipping over holding. Instead, points follow a mathematical curve
 with diminishing returns for size and real rewards for holding,
 breadth and consistency.
 
-> **Devnet points are provisional test points.** They carry no
-> airdrop value and do not guarantee any allocation. The OS Metal
-> token and trader airdrop are **coming soon** — no claim, private
-> sale or snapshot date has been announced. See
+> **Season not started — devnet earns 0 allocation points.** No points
+> season is running. Any devnet points display is a test display only:
+> **0 allocation value**, no airdrop value, and no allocation guarantee.
+> The formula below describes how a future announced season would be
+> scored. The OS Metal token and trader airdrop are **coming soon** —
+> no claim, private sale or snapshot date has been announced. See
 > [Airdrop & trader points](airdrop.md).
 
 ## The formula
@@ -103,8 +105,8 @@ in a day.
 | $10,000 whale, one day | 316.2 | 0 | ×1.00 | 0 | **316.2** |
 | $10/day × 30 days, held | 300.0 | ~37 | ×1.00 | +26.9 | **~364** |
 
-Your own breakdown — trade, holding, diversity, consistency and
-tier — is shown on the website's
+In a future announced season, your breakdown — trade, holding,
+diversity, consistency and tier — would be shown on the website's
 [Top Traders leaderboard](https://os-metal-exchange.pages.dev/leaderboard/),
 your profile, and the airdrop points checker.
 
@@ -157,9 +159,10 @@ Each lot's holding score is capped at 90 days. After that the
 position keeps its earned holding points but does not add more.
 
 **Do devnet points count for the airdrop?**
-No. Devnet points are provisional test points with no airdrop
-value. Only settled trades on the official program during an
-announced season count, under that season's published terms.
+No — devnet earns **0 allocation points**. No season has started; any
+devnet display is test-only with no airdrop value. Only settled trades
+on the official program during a future announced season would count,
+under that season's published terms.
 
 **How many tokens will my points get?**
 Not fixed in advance. Points are not tokens, have no cash value,

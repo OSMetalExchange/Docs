@@ -1,23 +1,34 @@
 # Metals and units
 
-Full planned metals list, with launch phase:
+Ten metals are planned. On the devnet preview
+(<https://os-metal-exchange.pages.dev>, API
+<https://osmetal-api.osmetalexchange.workers.dev>) status may be
+**degraded with some metals halted** when feeds are stale or delayed —
+this is not "10 metals live", not 24/7 trading, and not mainnet. No real
+user funds are accepted.
 
-| Metal     | Symbol | Phase       | Quoted unit       | Smallest trade  |
-|-----------|--------|-------------|-------------------|-----------------|
-| Gold      | Au     | MVP launch  | troy ounce / gram | fractional gram |
-| Silver    | Ag     | MVP launch  | troy ounce / gram | fractional gram |
-| Copper    | Cu     | MVP launch  | kilogram / pound  | fractional kg   |
-| Nickel    | Ni     | Coming      | kilogram          | fractional kg   |
-| Aluminium | Al     | Coming      | kilogram          | fractional kg   |
-| Zinc      | Zn     | Coming      | kilogram          | fractional kg   |
-| Iron      | Fe     | Coming      | kilogram          | fractional kg   |
-| Platinum  | Pt     | Coming      | troy ounce / gram | fractional gram |
-| Palladium | Pd     | Coming      | troy ounce / gram | fractional gram |
-| Lead      | Pb     | Coming      | kilogram          | fractional kg   |
+Metal tokens are **synthetic price exposure redeemable in USDC — not
+physical metal and not physical redemption**. Devnet mints are classic
+SPL Token mints (**not Token-2022**); verify mint addresses via
+[Official links & verification](../security/official-links.md).
 
-Coming metals list only when a reliable oracle feed and a hedge exist for
-them — no feed, no hedge, no listing.
+| Metal | Token | 1 token = |
+|---|---|---|
+| Gold | `mAU` | 1 gram |
+| Silver | `mAG` | 1 gram |
+| Copper | `mCU` | 1 kilogram |
+| Nickel | `mNI` | 1 kilogram |
+| Aluminium | `mAL` | 1 kilogram |
+| Zinc | `mZN` | 1 kilogram |
+| Iron | `mFE` | 1 kilogram |
+| Platinum | `mPT` | 1 gram |
+| Palladium | `mPD` | 1 gram |
+| Lead | `mPB` | 1 kilogram |
 
-The spread is a flat 0.25% on every metal. Exact symbols, decimals and
-minimums will be fixed in the launch configuration and published here
-before trading opens.
+Fractional amounts are a design goal; exact minimums are shown in each
+quote. A metal lists for real trading only when a reliable, licensed
+oracle feed and a hedge exist for it — no feed, no hedge, no listing.
+Delayed-reference metals stay halted when their feed is stale.
+
+The spread is a flat **0.25%** on every metal, shown in every quote
+before you confirm. See [Fees and spreads](fees.md).

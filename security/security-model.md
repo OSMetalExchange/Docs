@@ -1,9 +1,14 @@
 # Security model
 
-> **Status: pre-launch.** Nothing is live, no user funds are being
-> accepted, and there is no deployed program to trade with yet. The
-> controls below marked *(launch gate)* must be in place before real
-> trading starts — we publish them now so you can hold us to them.
+> **Status: pre-launch, devnet only.** No mainnet trading is live and
+> no real user funds are being accepted. The devnet program is
+> `43bZVCoQrBULYmiNPw5otAAByV9it81eSvMbpAEUcQ1k` (website <https://os-metal-exchange.pages.dev>, API
+> <https://osmetal-api.osmetalexchange.workers.dev>; status may be degraded with metals
+> halted on stale/delayed feeds). Devnet mints are classic SPL Token,
+> not Token-2022. The controls below marked *(launch gate)* must be in
+> place before real trading starts — we publish them now so you can
+> hold us to them. External audit, legal/licensing, and hedge gates
+> are pending.
 
 - **On-chain guards:** pause controls, price freshness/confidence
   checks, reserve-coverage checks, checked arithmetic and per-metal
@@ -41,6 +46,16 @@
   a scammer. See [Avoid scams](anti-scam.md) and
   [Official links & verification](official-links.md).
 
-Found a security issue? Please report it privately to the team rather
-than disclosing it publicly. A dedicated security contact will be
-published here before launch.
+Found a security issue? Please report it privately to
+**contact@osmetalexchange.com** (subject: `Security report`) rather
+than disclosing it publicly; see the [bug bounty](bug-bounty.md) for
+scope and terms. Machine-readable contact (RFC 9116, canonical):
+https://os-metal-exchange.pages.dev/.well-known/security.txt
+Bug-bounty policy: https://os-metal-exchange.pages.dev/bug-bounty/
+Note: as of 2026-12-15 the `osmetalexchange.com` domain had no MX
+records when last verified, so mail may bounce until MX records and
+the mailbox are configured — if it bounces, reach the team via the
+GitHub org (https://github.com/OSMetalExchange) without posting
+details publicly. No independent external audit has been completed
+yet, and on-chain program security metadata is pending an
+authority-signed write (not yet on-chain).

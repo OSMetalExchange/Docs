@@ -1,10 +1,16 @@
 # FAQ
 
 **Is OS Metal Exchange live?**
-Not yet. We are completing Phase 0 through Phase 3 before launch.
+No mainnet trading is live and no real user funds are accepted. A devnet
+preview (test funds only) is at <https://os-metal-exchange.pages.dev> with API
+<https://osmetal-api.osmetalexchange.workers.dev>; status may be degraded with some
+metals halted on stale/delayed feeds. External audit, legal/licensing,
+and hedge gates are pending before any mainnet launch.
 
-**Which metals first?**
-Gold, silver and copper, with nickel, iron and more planned.
+**Which metals?**
+Ten metals are planned (mAU, mAG, mPT, mPD by the gram; mCU, mNI, mAL,
+mZN, mFE, mPB by the kilogram), each tradable only with a fresh licensed
+feed and a hedge — halted metals cannot be traded.
 
 **What do I pay with?**
 USDC on Solana.
@@ -13,11 +19,13 @@ USDC on Solana.
 Yes — fractional units are a core design goal.
 
 **Where do prices come from?**
-Live market oracle feeds, with anti-bot and staleness protections.
+Market oracle/reference feeds with anti-bot and staleness protections;
+stale or delayed feeds halt that metal instead of guessing a price.
 
 **Is my metal physically stored?**
-The launch model is reserve-backed and hedged, redeemable in USDC.
-Physical redemption is a later-phase goal.
+No. Tokens are synthetic price exposure redeemable in USDC — not
+physical metal, not vaulted metal, and no physical redemption is
+offered or promised.
 
 **Is there an OS Metal token?**
 Coming soon — no launch date and no price have been announced, and
@@ -30,9 +38,16 @@ No. Anyone offering you a private-sale allocation today is running
 a scam. See [Avoid scams](../security/anti-scam.md).
 
 **How does the airdrop work?**
-Genuine trading earns points; points and tier determine eligibility
-and share of the 30% Airdrop allocation if and when a distribution
-takes place. Wash trading and bot/sybil farming earn nothing, and
+No season has started. Devnet activity earns **0 allocation points** and
+no airdrop claim is open. If a season is announced, genuine trading in
+that season would earn points; points and tier would determine
+eligibility and share of the 30% Airdrop allocation if and when a
+distribution takes place. Wash trading and bot/sybil farming earn nothing, and
 exact scoring thresholds are not published. The Top Traders
 leaderboard ranks traders by points each season. See
 [Airdrop & trader points](../getting-started/airdrop.md).
+
+**How do I contact you / report a security issue?**
+Email contact@osmetalexchange.com. Canonical security.txt:
+<https://os-metal-exchange.pages.dev/.well-known/security.txt> · Bug-bounty policy:
+<https://os-metal-exchange.pages.dev/bug-bounty/>

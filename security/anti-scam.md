@@ -1,8 +1,10 @@
 # Avoid scams
 
-OS Metal Exchange is pre-launch: nothing is live and no token exists
-yet. That makes this simple — right now, **every** offer involving
-our name is a scam. When we do launch, these rules will still protect
+OS Metal Exchange is pre-launch: no mainnet trading is live, no real
+user funds are accepted, and no OS Metal token exists yet. A devnet
+preview (test funds only) runs at <https://os-metal-exchange.pages.dev>. That
+makes this simple — right now, **every** offer to sell you a token,
+allocation, or mainnet trade involving our name is a scam. When we do launch, these rules will still protect
 you:
 
 ## We will never…
@@ -17,7 +19,8 @@ you:
   in your wallet are bait — don't interact with them, don't visit
   sites named in their metadata. Our trader points programme (see
   [Airdrop & trader points](../getting-started/airdrop.md)) has **no
-  claim open** and no token exists yet: any "claim your OS Metal
+  season started, devnet earns 0 allocation points, and no claim
+  open**, and no token exists yet: any "claim your OS Metal
   airdrop" link, DM, or countdown today is a scam.
 - **Sell you a token or a "private sale" allocation.** No OS Metal
   token exists yet and **no private sale is open** — the token is
@@ -29,8 +32,9 @@ you:
 
 ## Protect yourself
 
-1. **Check the address bar.** Only `osmetalexchange.com` (preview:
-   `os-metal-exchange.pages.dev`). Bookmark it; type it yourself.
+1. **Check the address bar.** Only `os-metal-exchange.pages.dev`
+   today (`osmetalexchange.com` is not yet attached to the website).
+   Bookmark it; type it yourself.
    See [Official links & verification](official-links.md).
 2. **Verify tokens by mint address, not name.** Fake tokens copy our
    name, symbol, and logo. Only mints listed on the official-links
@@ -47,5 +51,7 @@ you:
    take the minute to verify on the official page.
 
 If you spot a fake site, account, or token using our name, report it
-to the platform hosting it and let us know through an official
-channel — do not engage with the scammer.
+to the platform hosting it and let us know at
+contact@osmetalexchange.com — do not engage with the scammer.
+Canonical security.txt: <https://os-metal-exchange.pages.dev/.well-known/security.txt> ·
+Bug-bounty policy: <https://os-metal-exchange.pages.dev/bug-bounty/>

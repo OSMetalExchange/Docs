@@ -47,6 +47,17 @@ the PoC.
   will tell you the assessed severity and amount before you are asked
   to do anything further; we will not quietly downgrade a proven
   Critical.
+- **External audit pending.** No independent external audit of the
+  program has been completed yet; internal review and this bounty are
+  not a substitute for one. Do not treat the absence of a published
+  finding as proof the code is safe.
+- **On-chain security metadata pending.** Solana program security
+  metadata (the on-chain `security.txt`/`security.json` contact
+  record) is prepared but **not yet written on-chain** — it is pending
+  an authority-signed update. Until that write is verified on-chain,
+  this document and the website `security.txt` below are the
+  authoritative contact record; do not trust a different contact
+  claimed for the program elsewhere.
 - If a finding is only exploitable on devnet because of a devnet-only
   configuration (e.g. labelled test-oracle metals), tell us — it may
   still qualify if the same code path would matter on mainnet.
@@ -114,7 +125,8 @@ that put funds, fees, or admin control at risk:
 
 ## How to report
 
-Email **bugbounty@osmetalexchange.com** with:
+Email **contact@osmetalexchange.com** (subject: `Security report`)
+with:
 
 - Title and affected component (program / API / admin / frontend).
 - Severity you claim and why (impact, funds at risk, preconditions).
@@ -124,10 +136,24 @@ Email **bugbounty@osmetalexchange.com** with:
 
 Do **not** open a public GitHub issue for a vulnerability.
 
-> Mailbox note: the `osmetalexchange.com` domain is being attached;
-> if mail to `bugbounty@osmetalexchange.com` bounces, reach the team
-> via the GitHub org (https://github.com/OSMetalExchange) and say you
-> have a security report — do not post details publicly.
+> Mailbox note (honest status, 2026-12-15): `contact@osmetalexchange.com`
+> is the only official contact address, but the `osmetalexchange.com`
+> domain had **no MX records** when last verified, so mail may bounce
+> until MX records and the mailbox are configured. If your report
+> bounces, reach the team via the GitHub org
+> (https://github.com/OSMetalExchange) and say you have a security
+> report — do not post details publicly.
+>
+> Machine-readable contact (RFC 9116):
+> https://os-metal-exchange.pages.dev/.well-known/security.txt
+> (canonical; an identical copy is served at `/security.txt` and kept
+> at `security.txt` in the MetalExchange repo — the website file is
+> the source of truth if copies ever differ).
+>
+> GitHub private vulnerability reporting: if the Security tab of the
+> relevant repository offers "Report a vulnerability", you may use
+> that instead of email. We do not claim it is enabled on every
+> repository — check the Security tab; never open a public issue.
 
 ## Response timelines
 
@@ -149,6 +175,12 @@ _No reports yet — be the first._
 
 - Website: https://os-metal-exchange.pages.dev (domain
   `osmetalexchange.com` being attached)
+- Security contact: contact@osmetalexchange.com — the only official
+  contact email; anyone writing from another address claiming to be
+  us is unverified
+- security.txt (RFC 9116):
+  https://os-metal-exchange.pages.dev/.well-known/security.txt
+- Bug bounty: https://os-metal-exchange.pages.dev/bug-bounty/
 - GitHub: https://github.com/OSMetalExchange
 - Devnet program: `43bZVCoQrBULYmiNPw5otAAByV9it81eSvMbpAEUcQ1k`
 
