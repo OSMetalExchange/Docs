@@ -240,12 +240,11 @@ Bug-bounty policy: <https://os-metal-exchange.pages.dev/bug-bounty/> (also
 
 | Channel | Link |
 |---|---|
-| Website (devnet preview) | <https://os-metal-exchange.pages.dev> |
-| API (devnet) | <https://osmetal-api.osmetalexchange.workers.dev> |
-| Domain | `osmetalexchange.com` — not yet attached to the website |
+| Website (devnet preview) | <https://osmetalexchange.com> |
+| Domain | `osmetalexchange.com` 
 | Contact | contact@osmetalexchange.com |
 | security.txt (canonical) | <https://os-metal-exchange.pages.dev/.well-known/security.txt> |
-| Bug bounty | <https://os-metal-exchange.pages.dev/bug-bounty/> |
+| Bug bounty | <https://osmetalexchange.com/bug-bounty/> |
 | GitHub org | <https://github.com/OSMetalExchange> |
 | Docs | GitBook site linked from the website/org once connected — see the `Docs` repo |
 | Discord / X | Coming soon — no official accounts yet; anyone DMing you as OS Metal Exchange is a scammer |
